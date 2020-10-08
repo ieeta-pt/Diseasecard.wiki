@@ -1,1 +1,1 @@
-## [[How to became a developer?|DevelopmentCycle]]
+## [[How to become a developer?|DevelopmentCycle]]
